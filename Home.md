@@ -11,15 +11,15 @@ This is pure JavaScript Plugins
 >        <div id="selectImg">                       
 >             <select name="" >
 >                 <option value="">Select Item</option>                
->                 <option img='https://upload.wikimedia.org/wikipedia/commons/f/f9/Flag_of_Bangladesh.svg' value="alom">Alom</option>                
->                 <option img ='https://upload.wikimedia.org/wikipedia/en/thumb/b/be/Flag_of_England.svg/1280px-Flag_of_England.svg.png' value="basir">Basir</option>                
->                 <option img='https://upload.wikimedia.org/wikipedia/commons/f/f9/Flag_of_Bangladesh.svg' value="asad">Asad</option>                
->                 <option img='https://upload.wikimedia.org/wikipedia/commons/f/f9/Flag_of_Bangladesh.svg' value="barek">Barek</option>                      
+>                 <option value="alom">Alom</option>                
+>                 <option value="basir">Basir</option>                
+>                 <option value="asad">Asad</option>                
+>                 <option value="barek">Barek</option>                      
 >             </select>                   
 >         </div> 
 ```
 ***
- > `<script> pureScriptTab('#tab'); </script>`         
+ > `<script> pureScriptSearchNSelect('#selectImg'); </script>`         
 ***
 ### For The Clear Concept Please See The Markup Code 
 Note: This is Open source Plugins
