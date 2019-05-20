@@ -2,13 +2,14 @@
 This is pure JavaScript Plugins
 
 ## installation 
-### Add This script file in your html page
-> ```<script src='script.js'></script>```
-### Add this css in your style sheet
-> ```<link rel="stylesheet" href="style.css">```
-### Add this markup in your markup sheet
+
+### Add this style sheet in your html page
+> ```
+> <link rel="stylesheet" href="style.css">
+> ```
+### Add markup like this, in your html page
 ```
->        <div id="selectImg">                       
+>        <div id="anyId">                       
 >             <select name="" >
 >                 <option value="">Select Item</option>                
 >                 <option value="alom">Alom</option>                
@@ -18,8 +19,12 @@ This is pure JavaScript Plugins
 >             </select>                   
 >         </div> 
 ```
-***
- > `<script> pureScriptSearchNSelect('#selectImg'); </script>`         
+*** 
+### Add This script file in your html page
+> ```
+> <script src='script.js'></script>`
+> <script> pureScriptSearchNSelect('#anyId'); </script>   
+> ```     
 ***
 ### For The Clear Concept Please See The Markup Code 
 Note: This is Open source Plugins
